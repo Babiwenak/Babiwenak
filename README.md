@@ -1,8 +1,8 @@
-[![Babiwenak, a lookout over the mountains at dusk](https://raw.githubusercontent.com/Babiwenak/Babiwenak/main/lookout.svg)](https://github.com/Babiwenak/Babiwenak/tree/main/BuilderScout)
+[![Babiwenak, a lookout over the mountains at dusk](https://raw.githubusercontent.com/Babiwenak/Babiwenak/main/lookout.svg)](https://github.com/Babiwenak/BuilderScout)
 
 I’m building a Builder Base scout that has to share 8 GB of RAM with an emulator. The first version uses a 785-byte model to spot battles in video previews.
 
-### [BuilderScout](https://github.com/Babiwenak/Babiwenak/tree/main/BuilderScout)
+### [BuilderScout](https://github.com/Babiwenak/BuilderScout)
 
 Would you fill six camps the same way for both bases?
 
@@ -13,4 +13,4 @@ Would you fill six camps the same way for both bases?
 
 Move a defense on the map and the planner scores four entry routes again. Log how an attack went and it uses that result the next time it sees a similar base.
 
-[Run it locally](https://github.com/Babiwenak/Babiwenak/tree/main/BuilderScout#run-on-a-mac) · [See the replay labels](https://github.com/Babiwenak/Babiwenak/blob/main/BuilderScout/labels.json) · [Email](mailto:babiwenak@proton.me)
+[Run it locally](https://github.com/Babiwenak/BuilderScout#run-on-a-mac) · [See the replay labels](https://github.com/Babiwenak/BuilderScout/blob/main/labels.json) · [Email](mailto:babiwenak@proton.me)
