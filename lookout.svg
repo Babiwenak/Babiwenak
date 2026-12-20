@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 256" width="1080" height="256">
+<title>Babiwenak · Lookout</title>
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#091425"/><stop offset=".58" stop-color="#193759"/><stop offset="1" stop-color="#67ccbd"/></linearGradient>
+ <path id="pine" d="M0 0l-7 17h3l-8 14h5l-10 16h14v9h6v-9h14L7 31h5L4 17h3Z"/>
+ <path id="star" d="M0-7 1-1 7 0 1 1 0 7-1 1-7 0-1-1Z"/>
+</defs>
+<rect width="1080" height="256" fill="url(#sky)"/>
+<circle cx="851" cy="110" r="88" fill="#9ff2c4" opacity=".06"/>
+<circle cx="851" cy="110" r="67" fill="#9ff2c4" opacity=".12"/>
+<circle cx="851" cy="110" r="53" fill="#b3f5d2"/>
+<g fill="#b3f5d2"><use href="#star" x="611" y="55"/><use href="#star" x="737" y="101"/><use href="#star" x="993" y="31"/><use href="#star" x="416" y="52"/>
+<path d="M150 34h2v2h-2zM398 162h2v2h-2zM519 88h3v3h-3zM693 35h2v2h-2zM950 75h3v3h-3zM1031 125h2v2h-2zM880 29h2v2h-2zM738 72h2v2h-2zM66 66h3v3h-3zM481 44h2v2h-2z"/>
+</g>
+<path fill="#2c5f72" d="M0 219 95 195 174 216 302 188 405 203 517 149 558 166 681 94 802 166 851 148 944 190 1080 105V256H0Z"/>
+<path fill="#5fa9a8" d="m681 94-65 38 32-8 2 7 18-14 13 5 9-10 35 8Z"/>
+<path fill="#18394d" d="M0 171 107 210 195 190 274 221 439 179 526 204 610 156 738 204 825 167 913 140 1000 174 1080 148V256H0Z"/>
+<path fill="#0b1a2b" d="M0 211 137 235 223 217 383 244 541 214 639 230 772 200 874 166 938 161 1080 206V256H0Z"/>
+<g fill="#0b1a2b"><use href="#pine" x="770" y="154"/><use href="#pine" x="797" y="169"/><use href="#pine" x="981" y="126"/><use href="#pine" x="1011" y="145"/><use href="#pine" x="1051" y="138"/><use href="#pine" x="539" y="169"/><use href="#pine" x="571" y="180"/><use href="#pine" x="16" y="158"/>
+<path d="M882 117h59v7h-59zM884 99l28-17 28 17v4h-56zM890 101h44v19h-44z"/>
+<path stroke="#0b1a2b" stroke-width="5" d="m895 120-8 51 41-47m0-4 8 51-41-47m17-38V55"/>
+<path fill="#ffaf70" d="M912 55l26 6-26 7z"/><path fill="#ffe3a3" d="M895 104h8v10h-8zM907 104h9v10h-9zM920 104h9v10h-9z"/>
+</g>
+<text x="65" y="143" font-family="monospace" font-weight="bold" font-size="74" letter-spacing="-4" fill="#effbf5">Babiwenak</text>
+</svg>

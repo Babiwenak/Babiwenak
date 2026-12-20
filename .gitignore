@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.ruff_cache/
+.DS_Store
+*.db
+*.png
+*.mp4
+plan.json
+calibration.json
